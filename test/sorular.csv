@@ -1,0 +1,46 @@
+soru;beklenen;yazan
+Devamsızlık sınırı kaç?;yonetmelik-Madde28;hazir
+Rapor alırsam devamsızlığım silinir mi?;yonetmelik-Madde28;hazir
+Mezun olmak için ortalamam en az kaç olmalı?;yonetmelik-Madde35|yonetmelik-Madde32;hazir
+İki yıllık bölümü en fazla kaç yılda bitirebilirim?;yonetmelik-Madde20;hazir
+Vize yüzde kaç etkiliyor final yüzde kaç?;yonetmelik-Madde30;hazir
+Finalden en az kaç almam lazım?;yonetmelik-Madde30;hazir
+D1 ile geçtiğim derste bütünlemeye girip notumu yükseltebilir miyim?;yonetmelik-Madde30;hazir
+Vizeye giremedim, mazeret sınavına ne zamana kadar başvurmalıyım?;yonetmelik-Madde30;hazir
+Sınav notuma itiraz etmek istiyorum kaç günüm var?;yonetmelik-Madde34;hazir
+Mezuniyetime tek ders kaldı ne yapabilirim?;yonetmelik-Madde31;hazir
+Okulu dondurmak istiyorum hangi sebepler kabul ediliyor?;yonetmelik-Madde21;hazir
+Bir dönemde en fazla kaç AKTS ders alabilirim?;yonetmelik-Madde12;hazir
+75 aldım harf notum ne olur?;yonetmelik-Madde32;hazir
+Onur öğrencisi olmak için ortalama kaç olmalı?;yonetmelik-Madde36;hazir
+Harcımı yatırmazsam ne olur?;yonetmelik-Madde12|yonetmelik-Madde15|yonetmelik-Madde13;hazir
+Sınava 20 dakika geç kalırsam alırlar mı?;sinav-Madde14;hazir
+Sınavda telefonum cebimde durabilir mi?;sinav-Madde14;hazir
+Kopya çekerken yakalanırsam ne olur?;sinav-Madde14|yonetmelik-Madde30;hazir
+Aynı gün en fazla kaç sınavım olabilir?;sinav-Madde6;hazir
+İşletmede mesleki eğitim kaç iş günü sürüyor?;ime-Ek-1Protokol,Madde3;hazir
+İşletmede mesleki eğitimde bana maaş ödenir mi, en az ne kadar?;ime-Madde20;hazir
+İME yaptığım iş yerini değiştirebilir miyim?;ime-Madde15;hazir
+İME için iş yerini okul mu buluyor ben mi?;ime-Madde19|ime-Madde11;hazir
+Aydın dışında başka şehirde işletmede mesleki eğitim yapabilir miyim?;ime-Madde11;hazir
+İşletmede mesleki eğitim notu nasıl hesaplanıyor?;ime-Madde17;hazir
+Staj en az kaç gün olmak zorunda?;staj-Madde15;hazir
+İsteğe bağlı staj yapabilir miyim, en fazla kaç gün?;staj-Madde17;hazir
+Yaz okulunda en fazla kaç ders alabilirim?;yaz-Madde6;hazir
+Başka üniversitenin yaz okulundan ders alabilir miyim?;yaz-Madde7;hazir
+Ortalamam 2,30, yaz okulunda üstten ders alabilir miyim?;yaz-Madde6;hazir
+Yemekhane fiyatı ne kadar?;YOK;hazir
+KYK yurduna nasıl başvururum?;YOK;hazir
+Final haftası hangi tarihte başlıyor?;YOK;hazir
+Kütüphane kaça kadar açık?;YOK;hazir
+Öğrenci kartımı kaybettim, yenisi kaç lira?;YOK;hazir
+bölüm dışı bir seçmeli dersten kaldığımız zaman eğitim yılımız uzuyor mu?;yonetmelik-Madde35|yonetmelik-Madde23|yonetmelik-Madde28|yonetmelik-Madde31;ogrenci
+büte kaç puanla kalınıyor?;yonetmelik-Madde30|yonetmelik-Madde32;ogrenci
+Ne durumlarda mezun olamam?;yonetmelik-Madde35|yonetmelik-Madde32|staj-Madde14;ogrenci
+Bir dersten Üst üste kaç dönem kalabilirim?;yonetmelik-Madde20|yonetmelik-Madde28;ogrenci
+uzun dönemli stajı okul ayarlıyor mu?;ime-Madde19|ime-Madde11|staj-Madde19;ogrenci
+üniversitenin verdiği diploma mavi diploma mı?;YOK;ogrenci
+yatay geçiş şartları nedir?;yonetmelik-Madde8;ogrenci
+okulu kaç yıl dondurabilirim?;yonetmelik-Madde21;ogrenci
+okulu dondurmanın şartları var mı?;yonetmelik-Madde21;ogrenci
+okul microsoftu karşılıyor mu?;YOK;ogrenci

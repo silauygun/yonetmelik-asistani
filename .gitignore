@@ -1,0 +1,7 @@
+.env
+.streamlit/secrets.toml
+.venv/
+__pycache__/
+.pytest_cache/
+veri/vektorler_ara.npz
+REHBER.md
