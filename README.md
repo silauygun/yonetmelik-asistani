@@ -2,7 +2,7 @@
 
 Aydın Adnan Menderes Üniversitesi öğrencilerinin yönetmelik sorularını cevaplayan, her cevapta dayandığı maddeyi gösteren bir RAG uygulaması. Cevap belgelerde yoksa tahmin etmek yerine "bulamadım" der.
 
-**Canlı demo:** _yayınladıktan sonra bağlantıyı buraya ekle_
+**Canlı demo:** https://adu-yonetmelik.streamlit.app
 
 > Öğrenci projesidir, üniversitenin resmî hizmeti değildir.
 
