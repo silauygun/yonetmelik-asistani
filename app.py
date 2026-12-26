@@ -13,9 +13,22 @@ SORU_SINIRI = 15  # oturum başına; ücretsiz API kotasını korur
 
 def anahtar_bul():
     try:
-        return st.secrets["GEMINI_API_KEY"]
+        k = st.secrets["GEMINI_API_KEY"]
     except Exception:  # secrets dosyası yoksa .env dosyasına bak
         return anahtar()
+    # Sık yapılan yapıştırma hatalarını düzelt: baştaki "GEMINI_API_KEY=", boşluk, fazladan tırnak
+    return k.split("=", 1)[-1].strip().strip("\"'“”") if k.strip().startswith("GEMINI_API_KEY") \
+        else k.strip().strip("\"'“”")
+
+
+def hata_aciklamasi(h):
+    """Kullanıcıya gösterilecek kısa neden. Hata metninin tamamı ekrana yazılmaz."""
+    kod = getattr(h, "code", None)
+    if kod == 429:
+        return "Ücretsiz kullanım kotası doldu, biraz sonra tekrar dene."
+    if kod in (400, 401, 403):
+        return f"API anahtarı kabul edilmedi (kod {kod})."
+    return f"Cevap servisine şu an ulaşılamıyor (kod {kod or type(h).__name__})."
 
 
 @st.cache_resource
@@ -75,8 +88,8 @@ if soru:
             else:
                 st.warning(c["cevap"])
         except Exception as h:
-            print("Hata:", type(h).__name__, h)  # ayrıntı yalnızca sunucu kaydında kalır
-            st.error("Cevap servisine şu an ulaşılamıyor. İlgili olabilecek maddeler aşağıda.")
+            print("Hata:", type(h).__name__, h, file=sys.stderr, flush=True)
+            st.error(hata_aciklamasi(h) + " İlgili olabilecek maddeler aşağıda.")
             for p in a.bul(soru, "kelime", 4):
                 madde_goster(p)
 
